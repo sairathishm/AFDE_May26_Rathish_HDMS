@@ -1,0 +1,10 @@
+# Helpdesk Ticket Management System — Backend dependencies
+# Pinned versions known to ship Python 3.14 wheels / be compatible with CPython 3.14.5.
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.11.0
+sqlalchemy>=2.0.36
+
+# Optional but useful — let FastAPI parse multipart forms if you ever upload files.
+python-multipart>=0.0.20
